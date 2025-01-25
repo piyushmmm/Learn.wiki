@@ -20,7 +20,7 @@ Technical Writing, SAAS Writing, API Documentation, Content Creation, Content Re
 ❖   Coordinate with an external agency to discuss and give feedback on content written by them.
 ❖  Team handling  & Work closely with the product and technology team.
 ❖   Coordinating with the sales team to make the required changes in college pages as per the client’s requirements or Client handling. 
-### Worked as Lead Content Developer in Careers360 from April 2019 to January 2022
+### Lead Content Developer in Careers360 from April 2019 to January 2022
 ❖  Write news about the latest event for the competitive domain.
 ❖  Analyse the competitors and accordingly modify, and edit our articles, and news to gain traffic.
 ❖  Write a Fresh SEO friendly Long write-up, and short write up.
@@ -37,4 +37,8 @@ Technical Writing, SAAS Writing, API Documentation, Content Creation, Content Re
 ### Drishti IAS Private Ltd (from January 2017 to July 2018)
 ❖ Academic Content Writing and content Creation (based on various subject-related standard books and NCERT books concepts and current affairs).
 ❖ Academic content writing, Research oriented content writing, Creation of objective as well as subjective questions & answers, Editing, Proofreading, Translation
-
+### Educational Qualification
+Academic Background:
+● Master of Computer Application (MCA) from M.M.M.E.C. Gorakhpur.
+● Bachelor of Science (B.Sc.) from the C.S.J.M. University, Kanpur.
+● Intermediate (12th) from S.S. Inter College Kanpur.
