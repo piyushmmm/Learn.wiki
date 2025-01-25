@@ -13,12 +13,8 @@ While government hospitals offer better salaries and benefits, private hospitals
 ### High demand but lower value perception 
 Despite the high demand for nurses, the profession's value and compensation haven't kept pace with other fields
 ## Below is a comparison of average annual salaries across various professions:
-।Profession।              ।Average Annual Salary (INR)। 
-<br>
-।Registered Nurse (RN)।   ।318,559।
-<br>
-।Investment Banker।       ।1,000,000 - 2,000,000।   
-<br>
-।Software Engineer।   ।6,00,000 - 12,00,000।
-<br>
-।Chartered Accountant।  ।700,000 - 1,500,000।
+| Profession             | Average Annual Salary (INR)   |
+|-------------------------|-------------------------------|
+| Registered Nurse (RN)   | ₹318,559                     |
+| Investment Banker       | ₹1,000,000 - ₹2,000,000      |
+| Software Engineer       | ₹600,000 - ₹1,200,000        |
