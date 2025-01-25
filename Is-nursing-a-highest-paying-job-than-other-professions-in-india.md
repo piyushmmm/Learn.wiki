@@ -1,5 +1,7 @@
 In India, nursing is a respected profession; however, it does not rank among the highest-paying careers. Here are some reasons why:
+
 ![Highest-Paying-Nursing-Jobs](https://github.com/user-attachments/assets/e1ca0143-6554-4e24-b500-c414e4ec6d77)
+
 ## Lower entry-level salaries 
 Starting salaries for nurses in India are generally lower compared to fields like technology, finance, or management.
 ## Slower salary growth 
