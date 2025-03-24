@@ -3,7 +3,7 @@ Motivated by results, I am a technical writer with expertise in producing compre
 
 ### Contact Details
 
-pd2343@gmail.com                                  ;                          +919560501377
+pd2343@gmail.com      &nbsp;&nbsp;&nbsp;                     +919560501377
 
 ## **Skills:**
 
@@ -35,7 +35,7 @@ pd2343@gmail.com                                  ;                          +91
 
 * Managed documentation projects in an Agile environment, participating in daily stand-ups and sprint planning sessions using JIRA.
 
-**Collegedekho                              Jan 2022 - Nov 2023**
+**Collegedekho     &nbsp;&nbsp;&nbsp;                      Jan 2022 - Nov 2023**
 
 * Developed and maintained technical documentation in Confluence to create user guides, installation manuals, and FAQs.
 
@@ -50,3 +50,21 @@ pd2343@gmail.com                                  ;                          +91
 * Maintained release notes and change logs in JIRA, ensuring that updates were communicated effectively to users and stakeholders.
 
 * Tested pre-release software to understand the functionality and work procedures.
+
+**Careers360   &nbsp;  Apr 2019 - Jan 2022**
+* Developed comprehensive user manuals and help guides using MadCap Flare, ensuring consistency in documentation structure.
+
+* Created internal process documentation for IT teams using Confluence, ensuring consistency across deployments.
+
+* Collaborated with UX/UI designers and developers to refine content and user flows, using Draw.io to create wireframes and workflow diagrams. 
+
+* Developed context-sensitive online help systems using Adobe RoboHelp, improving user accessibility and reducing customer support inquiries.
+
+* Writing YouTube video scripts and creating videos. 
+
+* Monitor Google Analytics and Google trends and accordingly write articles and blogs. 
+
+**Drishti IAS &nbsp;  Jan 2017 - Jan 2018**
+
+Academic content writing, research-orientated content writing, and creation of objective as well as subjective questions & answers for UPSC exam. 
+Editing, Proofreading, Translation
