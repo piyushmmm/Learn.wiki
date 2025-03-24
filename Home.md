@@ -35,9 +35,7 @@ pd2343@gmail.com                                  ;                          +91
 
 * Managed documentation projects in an Agile environment, participating in daily stand-ups and sprint planning sessions using JIRA.
 
-
-** **Collegedekho                              Jan 2022 - Nov 2023 ****
-
+**Collegedekho                              Jan 2022 - Nov 2023**
 
 * Developed and maintained technical documentation in Confluence to create user guides, installation manuals, and FAQs.
 
