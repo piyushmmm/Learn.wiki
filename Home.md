@@ -3,7 +3,7 @@ Motivated by results, I am a technical writer with expertise in producing compre
 
 ### Contact Details
 
-pd2343@gmail.com                                                           +919560501377
+pd2343@gmail.com                                  ;                          +919560501377
 
 ## **Skills:**
 
@@ -17,7 +17,7 @@ pd2343@gmail.com                                                           +9195
 
 **Info Edge Pvt Ltd                                      November 2023 to Present**
 
-* Streamlined technical documentation procedures; increased thetotal efficiency of the documentation workflow by 30%.
+* Streamlined technical documentation procedures; increased the total efficiency of the documentation workflow by 30%.
 
 * Incorporated MSTP standards into document generation, resulting in matching the global standards.
 
@@ -29,19 +29,19 @@ pd2343@gmail.com                                                           +9195
 
 * Reduced error rates by over 15% by reviewing and editing documents to guarantee technical accuracy.
 
-* Created system architecture diagrams using Draw.io,collaborating with developers and testers to depict complex workflows.
+* Created system architecture diagrams using Draw.io, collaborating with developers and testers to depict complex workflows.
 
-* Use GitHub for version control, tracking documentation updates,managing revisions, and enabling seamless team collaboration.
+* Use GitHub for version control, tracking documentation updates, managing revisions, and enabling seamless team collaboration.
 
-* Managed documentation projects in an Agile environment,participating in daily standups and sprint planning sessions using JIRA.
+* Managed documentation projects in an Agile environment, participating in daily stand-ups and sprint planning sessions using JIRA.
 
-**Collegedekho                              Jan 2022 - Nov 2023 **
+### **Collegedekho                              Jan 2022 - Nov 2023 **
 
 * Developed and maintained technical documentation in Confluence to create user guides, installation manuals, and FAQs.
 
 * Wrote comprehensive user guides for three important software releases and contributed to a 45% decrease in customer support enquiries by improving document clarity and detail.
 
-* Created manuals and standard operating procedures using. 
+* Created manuals and standard operating procedures. 
 
 * Markdown that reduced team onboarding time by 40%.
 
