@@ -1,1 +1,23 @@
-Welcome to the Learn wiki!
+                                                           **PIYUSH DIXIT**
+Motivated by results, I am a technical writer with expertise in producing comprehensible, concise, and engaging documentation for complex technical ideas. I have mentored and worked with cross-functional teams to improve documentation quality and user experience.
+
+### Contact Details
+pd2343@gmail.com                                                           +919560501377
+**Skills:**
+**Authoring Tool:** MadCap Flare, Adobe RoboHelp, DITA 
+**Design Tool:** Canva,Draw.io 
+**Capturing Tool:** Snag IT,Camtasia
+**Standard:** MSTP
+**Repositry:** Git
+**Process:** Agile, DDLC, SDLC
+## Work Experience
+**Info Edge Pvt Ltd                                      November 2023 to Present**
+Streamlined technical documentation procedures; increased thetotal efficiency of the documentation workflow by 30%.
+Incorporated MSTP standards into document generation, resulting in matching the global standards.
+Use AI tools (ChatGPT, Gemini & Microsoft Copilot) to enhance documentation quality, optimize workflows, boost content creation, and update efficiency.
+Mentored a couple of technical writers to understand the documentation process.
+Created user guides using MadCap Flare and collaborated with other teams, resulting in an 18% increase in customer satisfaction.
+Reduced error rates by over 15% by reviewing and editing documents to guarantee technical accuracy.
+Created system architecture diagrams using Draw.io,collaborating with developers and testers to depict complex workflows.
+Use GitHub for version control, tracking documentation updates,managing revisions, and enabling seamless team collaboration.
+Managed documentation projects in an Agile environment,participating in daily standups and sprint planning sessions using JIRA.
