@@ -5,7 +5,7 @@ Motivated by results, I am a technical writer with expertise in producing compre
 
 pd2343@gmail.com                                                           +919560501377
 
-**Skills:**
+## **Skills:**
 
 **Authoring Tool:** MadCap Flare, Adobe RoboHelp, DITA 
 **Design Tool:** Canva,Draw.io 
@@ -34,3 +34,19 @@ pd2343@gmail.com                                                           +9195
 * Use GitHub for version control, tracking documentation updates,managing revisions, and enabling seamless team collaboration.
 
 * Managed documentation projects in an Agile environment,participating in daily standups and sprint planning sessions using JIRA.
+
+Collegedekho                              Jan 2022 - Nov 2023 
+
+* Developed and maintained technical documentation in Confluence to create user guides, installation manuals, and FAQs.
+
+* Wrote comprehensive user guides for three important software releases and contributed to a 45% decrease in customer support enquiries by improving document clarity and detail.
+
+* Created manuals and standard operating procedures using. 
+
+* Markdown that reduced team onboarding time by 40%.
+
+* Implemented SEO techniques to write FAQs and SEO-optimized content, boosting page views by 35%.
+
+* Maintained release notes and change logs in JIRA, ensuring that updates were communicated effectively to users and stakeholders.
+
+* Tested pre-release software to understand the functionality and work procedures.
