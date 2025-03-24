@@ -12,7 +12,7 @@ The app may request permissions for location, SMS, and notifications. Tap Allow 
 
 **Step 3:** Register or Log In
 For First-Time Users (New Registration)
-Tap "Register" or "New User" option.
+Tap **Register** or **New User** option.
 Enter your registered mobile number linked to your bank account.
 You may receive an OTP (One-Time Password) via SMS. Enter the OTP to verify your number.
 Provide your account details (such as account number, customer ID, or debit card details).
