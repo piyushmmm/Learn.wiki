@@ -1,5 +1,7 @@
 **Introduction:** Gmail is a popular email tool that is used by users across the globe for their personal as well as official communication. You can check the steps given below to sign up for a page.
+
 **Prerequisite:** Active internet, Desktop/Laptop/Mobile/Tablet any electronic device
+
 **Step 1:** Open the Gmail Sign-Up Page
 Open a web browser (e.g., Chrome, Firefox, Edge).
 Go to the Gmail sign-up page: https://accounts.google.com/signup.
