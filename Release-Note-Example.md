@@ -1,14 +1,14 @@
 Version
  Version: X.X.X
-</br>
+<br>
 Release Date
  Date: 2025-03-30
-</br>
+<br>
 Overview
 This update improves the IRCTC website by optimizing booking performance, refining
 the interface, and resolving key bugs to ensure seamless navigation and transaction
 processing.
-</br>
+<br>
 New Features
  Faster Ticket Booking: Optimized backend processes to reduce booking time and
 enhance transaction speed.
