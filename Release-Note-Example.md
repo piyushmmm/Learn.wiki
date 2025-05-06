@@ -16,11 +16,13 @@ enhance transaction speed.
 responsiveness.
  PNR Status Alerts: Users can now receive real-time PNR status updates via SMS and
 email.
+<br>
 Improvements
  Enhanced search functionality with better filtering options for trains, quotas, and seat
 availability.
  Improved security features to ensure safe transactions and data privacy.
  Optimized loading speed for key pages, reducing wait times during peak hours.
+<br>
 Bug Fixes
  Resolved an issue where users faced session timeouts during the payment process.
  Fixed incorrect train schedule displays for certain routes.
@@ -28,7 +30,7 @@ Bug Fixes
 Known Issues
  Some users may experience minor delays in ticket confirmation status; a fix is in
 progress.
-
+<br>
 How to Access the Update
 
 Users can experience the updated IRCTC website by visiting www.irctc.co.in and clearing their
