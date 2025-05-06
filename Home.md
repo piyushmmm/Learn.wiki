@@ -35,7 +35,7 @@ pd2343@gmail.com      &nbsp;&nbsp;&nbsp;                     +919560501377
 
 * Managed documentation projects in an Agile environment, participating in daily stand-ups and sprint planning sessions using JIRA.
 
-**Collegedekho     &nbsp;&nbsp;&nbsp;                      Jan 2022 - Nov 2023**
+**GirnarSoft Education Services Private Ltd                                      &nbsp;&nbsp;&nbsp;                      Jan 2022 - Nov 2023**
 
 * Developed and maintained technical documentation in Confluence to create user guides, installation manuals, and FAQs.
 
@@ -51,7 +51,7 @@ pd2343@gmail.com      &nbsp;&nbsp;&nbsp;                     +919560501377
 
 * Tested pre-release software to understand the functionality and work procedures.
 
-**Careers360   &nbsp;  Apr 2019 - Jan 2022**
+**Pathfinder Publishing Private Ltd   &nbsp;  Apr 2019 - Jan 2022**
 * Developed comprehensive user manuals and help guides using MadCap Flare, ensuring consistency in documentation structure.
 
 * Created internal process documentation for IT teams using Confluence, ensuring consistency across deployments.
